@@ -1,0 +1,59 @@
+# ==========================================
+# SystemVerilog / Verilog Simulation Outputs
+# ==========================================
+
+# Icarus Verilog compiled simulation files
+*.vvp
+*.vpi
+
+# Waveform files
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.ghw
+
+# Simulation output logs
+*.log
+*.out
+
+# ==========================================
+# Synthesis and Build Outputs
+# ==========================================
+
+# Generic generated build directories
+build/
+obj_dir/
+work/
+*.o
+*.a
+
+# Yosys generated files
+*.json
+*.blif
+*.edif
+
+# Generated netlists and intermediate files
+*_netlist.v
+*_netlist.sv
+
+# ==========================================
+# Python / cocotb
+# ==========================================
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# ==========================================
+# Editor and Operating System
+# ==========================================
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
