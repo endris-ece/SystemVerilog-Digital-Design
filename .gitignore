@@ -57,3 +57,5 @@ env/
 .DS_Store
 Thumbs.db
 desktop.ini
+# Temporary simulation result files
+mux_results.txt
