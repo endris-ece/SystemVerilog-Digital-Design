@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 
 module comparator_4bit_tb;
     logic [3:0]A,B;
